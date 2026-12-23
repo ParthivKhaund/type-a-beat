@@ -4,6 +4,31 @@ Make music in Ableton Live 12 by typing or talking. The core is `abl`, a fast co
 no AI in the loop. Around it sit a song analyzer and three Claude Code skills. Users may have no
 music theory, so explain results in plain words.
 
+<!-- project-sync:start v1 -->
+## Sync protocol (every agent, every tool, every task)
+
+People and AI tools take turns on this repo. These files are their only shared memory.
+
+**Before work:** run `git pull --ff-only`, then read `docs/HANDOFF.md` and `NEXTSTEPS.md`.
+
+**A task is finished only after these steps, however small or rushed it was:**
+
+1. `NEXTSTEPS.md`: delete finished items, add work you discovered, and move anything the owner
+   just decided out of "Waiting on the owner".
+2. `docs/HANDOFF.md`: update the date, what works / is half-done / is broken, new decisions with
+   their reason, and what you verified.
+3. `AGENTS.md`: update it if commands, structure, conventions or gotchas changed.
+4. Commit the work and these files together, then push the current branch. The owner has already
+   approved this for every task, so do it without being asked and without asking. One exception:
+   if this file says that pushing needs the owner's OK or triggers a deploy, commit but do not push.
+5. End your reply with this line:
+   `Synced: <files updated> | <pushed, or "not pushed: reason">`
+
+Stopping midway? Do the same steps and write down where you stopped and the next action.
+Answered a question without changing or deciding anything? There is nothing to sync.
+Never write secrets or personal details in these files.
+<!-- project-sync:end -->
+
 ## Commands
 
 ```bash
